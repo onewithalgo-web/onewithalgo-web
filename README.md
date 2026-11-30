@@ -6,6 +6,7 @@ I'm a junior SOC and GRC analyst from Pietermaritzburg, South Africa, with a Dip
 
 **Start here**
 - [SOC-Simulator-Incident-Reports](https://github.com/onewithalgo-web/SOC-Simulator-Incident-Reports): phishing, ransomware, MFA fatigue, BEC and cloud identity cases, with MITRE ATT&CK mapping and STIX 2.1 IOCs
+- [GRC-Risk-Assessment](https://github.com/onewithalgo-web/GRC-Risk-Assessment): a risk register, control-evidence register, vendor risk assessment and board summary for a fictional SA financial-services firm, mapped to NIST CSF 2.0, ISO 27001, POPIA and Joint Standard 2
 - [cyberfox-detection-engine](https://github.com/onewithalgo-web/cyberfox-detection-engine): an explainable SSH auth-log detector (brute force, spraying, off-hours)
 - [Malware-Analysis-MSIL-RAT](https://github.com/onewithalgo-web/Malware-Analysis-MSIL-RAT): static and dynamic analysis of a live RAT in an isolated lab
 - [SQL-Injection-Write-Up](https://github.com/onewithalgo-web/SQL-Injection-Write-Up): a lab write-up with POPIA and GRC framing
